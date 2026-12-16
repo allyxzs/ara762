@@ -1,0 +1,189 @@
+{
+  "k_minimo": 5,
+  "retencao_max_dias": 90,
+  "eventos": [
+    {
+      "nome": "compra_concluida",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "valor_faixa": "100-200",
+        "cidade": "São Paulo",
+        "idade_faixa": "30-39",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "compra_concluida",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "valor_faixa": "100-200",
+        "cidade": "São Paulo",
+        "idade_faixa": "30-39",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "compra_concluida",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "valor_faixa": "100-200",
+        "cidade": "São Paulo",
+        "idade_faixa": "30-39",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "compra_concluida",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "valor_faixa": "100-200",
+        "cidade": "São Paulo",
+        "idade_faixa": "30-39",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "compra_concluida",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "valor_faixa": "100-200",
+        "cidade": "São Paulo",
+        "idade_faixa": "30-39",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "compra_concluida",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "valor_faixa": "100-200",
+        "cidade": "São Paulo",
+        "idade_faixa": "30-39",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "app_aberto",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "plataforma": "android",
+        "cidade": "Recife",
+        "idade_faixa": "20-29",
+        "plano": "free"
+      }
+    },
+    {
+      "nome": "app_aberto",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "plataforma": "android",
+        "cidade": "Recife",
+        "idade_faixa": "20-29",
+        "plano": "free"
+      }
+    },
+    {
+      "nome": "app_aberto",
+      "consentimento": true,
+      "retencao_dias": 30,
+      "campos": {
+        "plataforma": "android",
+        "cidade": "Recife",
+        "idade_faixa": "20-29",
+        "plano": "free"
+      }
+    },
+    {
+      "nome": "busca_realizada",
+      "consentimento": true,
+      "retencao_dias": 60,
+      "campos": {
+        "termo_categoria": "livros",
+        "cidade": "Curitiba",
+        "idade_faixa": "40-49",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "busca_realizada",
+      "consentimento": true,
+      "retencao_dias": 60,
+      "campos": {
+        "termo_categoria": "livros",
+        "cidade": "Curitiba",
+        "idade_faixa": "40-49",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "busca_realizada",
+      "consentimento": true,
+      "retencao_dias": 60,
+      "campos": {
+        "termo_categoria": "livros",
+        "cidade": "Curitiba",
+        "idade_faixa": "40-49",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "busca_realizada",
+      "consentimento": true,
+      "retencao_dias": 60,
+      "campos": {
+        "termo_categoria": "livros",
+        "cidade": "Curitiba",
+        "idade_faixa": "40-49",
+        "plano": "pro"
+      }
+    },
+    {
+      "nome": "clique_banner",
+      "consentimento": false,
+      "retencao_dias": 365,
+      "campos": {
+        "email": "pessoa@exemplo.com",
+        "ip": "203.0.113.7",
+        "banner": "promo"
+      }
+    },
+    {
+      "nome": "clique_banner",
+      "consentimento": false,
+      "retencao_dias": 365,
+      "campos": {
+        "email": "pessoa@exemplo.com",
+        "ip": "203.0.113.7",
+        "banner": "promo"
+      }
+    },
+    {
+      "nome": "localizacao_coletada",
+      "consentimento": true,
+      "retencao_dias": 180,
+      "campos": {
+        "latitude": -23.55,
+        "longitude": -46.63,
+        "cidade": "São Paulo"
+      }
+    },
+    {
+      "nome": "suporte_aberto",
+      "consentimento": true,
+      "retencao_dias": 90,
+      "campos": {
+        "nome_completo": "Pessoa Exemplo",
+        "telefone": "11999990000",
+        "mensagem": "não consigo entrar"
+      }
+    }
+  ]
+}
